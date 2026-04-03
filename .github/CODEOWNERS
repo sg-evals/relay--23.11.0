@@ -1,0 +1,8 @@
+# Default code owners
+*   @getsentry/owners-ingest
+
+# Legal
+/LICENSE  @getsentry/owners-legal
+
+# Build & Releases
+/.github/workflows/release*.yml  @getsentry/release-approvers
